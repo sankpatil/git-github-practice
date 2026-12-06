@@ -1,0 +1,7 @@
+Git and GitHub Learning
+
+1. Git is a Version Control System.
+2. GitHub is a Code Hosting Platform.
+3. git add stages changes.
+4. git commit saves changes.
+5. git push uploads commits to remote repository.
